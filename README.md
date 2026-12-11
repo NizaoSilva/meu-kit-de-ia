@@ -1,87 +1,153 @@
-# Meu Kit de IA
+# Meu Kit de IA para Ciência de Dados
+### Desafio de Projeto - DIO
 
-Desafio de Projeto da [DIO](https://dio.me): monte o seu kit de IA para o dia a dia e delegue uma tarefa real, com você no comando.
-
-O kit foi criado pelo Expert Bruno Lima com os prompts, templates, checklists e skills usados nas Aulas. Ele não é uma apostila: abra a pasta que resolve o seu problema, copie o modelo, adapte e use.
-
-**Copie → adapte → teste → confira → melhore**
-
-## Como Fazer o Desafio
-
-Você não precisa instalar nada nem saber programar. Tudo acontece no navegador.
-
-1. Clique em **Use this template**, depois em **Create a new repository**. Dê um nome simples, como `meu-kit-de-ia`, deixe **Public** e confirme.
-2. Siga os passos abaixo com uma tarefa real da sua semana.
-3. Preencha a seção [Minha Entrega](#minha-entrega) da sua cópia e entregue o link dela na DIO.
-
-## Os Passos
-
-1. **Escolha uma tarefa real.** Comece pelo trabalho que se repete na sua semana, como preparar uma reunião ou montar um relatório, e não pela ferramenta.
-2. **Pegue um modelo.** Abra a pasta do kit que combina com a sua tarefa. Cada modelo tem um botão de copiar no canto.
-3. **Adapte.** Troque o que está entre colchetes pelo seu contexto, objetivo, dados, limites e formato.
-4. **Teste.** A primeira resposta é um ponto de partida. Ajuste até funcionar para a sua realidade.
-5. **Delegue.** Com o [template de delegação](02-templates/03-delegacao.md), entregue a tarefa à IA. Peça o plano antes de ela começar, acompanhe e valide o resultado.
-6. **Confira.** Provável não é o mesmo que verdadeiro. Revise com o [Pare, Confira, Use](03-checklists/01-pare-confira-use.md) antes de usar.
-
-## O Que Tem no Kit
-
-| Pasta | Para que serve |
-|---|---|
-| [01-prompts](01-prompts) | Pedidos prontos para adaptar: escrita, comunicação, pesquisa, comparação e preparação de reuniões |
-| [02-templates](02-templates) | Estruturas para preencher: bom pedido, pesquisa e decisão, e delegação |
-| [03-checklists](03-checklists) | Revisão de respostas, de textos e de tarefas delegadas |
-| [04-skills](04-skills) | Como criar uma skill, e a Skill Preparador de Reuniões usada nas Aulas |
-| [05-delegacao-e-automacao](05-delegacao-e-automacao) | Gatilhos de automação, supervisão e checkpoints |
-
-## Os Frameworks das Aulas
-
-- **Bom pedido:** contexto + instrução + objetivo + formato. Quanto menos a IA precisa adivinhar, melhor você consegue avaliar a resposta.
-- **Pesquisa e decisão:** pergunta → pesquisa → critérios → comparação → você. Peça fontes quando precisar de informação externa. A decisão final é sua.
-- **Segurança:** pare → confira → use. Valide fatos, números, datas, fontes e contexto.
-- **Atalhos reutilizáveis:** criar → testar → ajustar → salvar. Separe as instruções fixas das informações que mudam a cada uso.
-- **Delegação:** objetivo + contexto + recursos + limites + sucesso. Autonomia funciona melhor quando o resultado esperado está claro.
-- **Supervisão:** definir → delegar → acompanhar → validar. Em tarefas maiores, confira o plano, acompanhe os checkpoints e valide o resultado.
-
-> A IA pode ajudar você a escrever, pesquisar, organizar e executar. A responsabilidade pelo resultado continua sendo sua.
+<a href="https://www.linkedin.com/in/vin%C3%ADcius-de-oliveira-silva-645097194/"><img src="https://static.licdn.com/aero-v1/sc/h/akt4ae504epesldzj74dzred8" alt="LinkedIn Icon" width="14px" height="14px"> LinkedIn</a>
 
 ---
 
-## Minha Entrega
+## 📌 Sobre o Projeto
 
-Na sua cópia, abra este README, clique no lápis (**Edit this file**) e role até aqui. Troque cada frase em itálico pelo que você fez e cole o texto dentro dos blocos já prontos. Para pôr um print, é só colar a imagem com Ctrl+V. No fim, clique em **Commit changes**.
+Este projeto foi desenvolvido como Desafio de Projeto da [DIO](https://www.dio.me/). O objetivo é montar um kit de IA para o dia a dia e delegar uma tarefa real, mantendo a decisão final comigo.
 
-Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal nos textos e nos prints.
+Minha formação é em **Ciência de Dados**, e adaptei o kit para apoiar a **análise exploratória de dados** e a comunicação dos resultados.
 
-### Minha Tarefa Real
+O kit original foi criado pelo Expert Bruno Lima, com os prompts, templates, checklists e skills usados nas Aulas.
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+**Copie → adapte → teste → confira → melhore**
 
-### Meus Atalhos
+## 🧰 Templates do Repositório
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+| Template | Para que serve | Aplicação no meu contexto |
+|---|---|---|
+| [Bom pedido](02-templates/01-bom-prompt.md) | Contexto, instrução, objetivo e formato | Base para pedir código e análises com contexto suficiente |
+| [Pesquisa e decisão](02-templates/02-pesquisa-e-decisao.md) | Pergunta, pesquisa, critérios, comparação e decisão | Comparar métodos, métricas e bibliotecas com base em fontes |
+| [Delegação](02-templates/03-delegacao.md) | Objetivo, contexto, recursos, limites e sucesso | Entregar à IA uma análise exploratória |
+
+## 🗂️ Outros Materiais de Apoio
+
+| Material | Uso |
+|---|---|
+| [Adaptar a comunicação](01-prompts/02-adaptar-comunicacao.md) | Base do meu segundo atalho |
+| [Comparar alternativas](01-prompts/04-comparar-alternativas.md) | Apoio para escolher métodos e modelos |
+| [Antes de delegar](03-checklists/03-antes-de-delegar.md) | Revisar o pedido antes de enviar |
+| [Pare, Confira, Use](03-checklists/01-pare-confira-use.md) | Conferir números, conclusões e fontes |
+| [Revisar texto da IA](03-checklists/02-revisar-texto-da-ia.md) | Verificar se a IA inventou algo |
+| [Supervisão e checkpoints](05-delegacao-e-automacao/02-supervisao-e-checkpoints.md) | Acompanhar plano, execução e resultado |
+| [Como estruturar uma skill](04-skills/01-como-estruturar-uma-skill.md) | Próximo passo: transformar o atalho de análise em skill |
+
+---
+
+## 🚀 Minha Entrega
+
+### 🎯 Minha Tarefa Real
+
+Escolhi **fazer a análise exploratória de uma base de dados**. É a etapa que se repete no começo de cada projeto de dados: entender as colunas, verificar a qualidade, encontrar padrões e resumir o que foi visto. A IA acelera o código, e a interpretação continua sendo minha.
+
+### ⚡ Meus Atalhos
+
+#### Atalho 1: planejar a análise exploratória
+
+Adaptado do [template de bom pedido](02-templates/01-bom-prompt.md).
+
+**Fica fixo:** as etapas e as regras. **Muda a cada uso:** a base, a pergunta e o dicionário de dados.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+CONTEXTO
+Sou formado em Ciência de Dados e vou analisar a base [nome], que trata de
+[assunto]. Colunas e tipos: [dicionário de dados].
+
+INSTRUÇÃO
+Escreva um código em Python (pandas e matplotlib) para a análise exploratória:
+tipos, valores ausentes, duplicados, outliers, distribuições e correlações.
+
+OBJETIVO
+Responder [pergunta] e decidir os próximos passos.
+
+FORMATO
+Código comentado, em blocos, com a explicação do que conferir em cada saída.
+
+REGRAS
+- Não invente colunas nem resultados.
+- Não remova nem preencha dados sem explicar e pedir minha aprovação.
+- Não trate correlação como causa.
 ```
+
+#### Atalho 2: explicar resultados para quem não é da área
+
+Adaptado de [Adaptar a comunicação](01-prompts/02-adaptar-comunicacao.md).
+
+**Fica fixo:** o tom, o formato e as regras. **Muda a cada uso:** o público, a decisão e os resultados.
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Preciso comunicar os resultados abaixo para [público], que precisa decidir
+[decisão].
+
+Use linguagem simples e entregue:
+1. as três principais descobertas;
+2. o que cada uma significa na prática;
+3. as limitações dos dados;
+4. os próximos passos sugeridos.
+
+Separe fatos encontrados de sugestões suas. Não invente números nem trate
+correlação como causa.
+
+Resultados:
+[cole aqui, sem dados pessoais ou confidenciais]
 ```
 
-### Minha Delegação
+### 🤝 Minha Delegação
+
+Criada a partir do [template de delegação](02-templates/03-delegacao.md).
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Fazer a análise exploratória da base anexada e responder: [pergunta].
+
+CONTEXTO
+Sou formado em Ciência de Dados. A base é pública e trata de [assunto].
+
+RECURSOS
+O arquivo [nome.csv], o dicionário de dados e Python.
+
+LIMITES
+- Não alterar o arquivo original.
+- Não remover nem preencher dados sem minha aprovação.
+- Não inventar informações nem concluir causalidade.
+- Não publicar nem compartilhar nada.
+
+SUCESSO
+Código que roda do início ao fim, resumo da qualidade dos dados, três a cinco
+descobertas sustentadas por números ou gráficos e limitações apontadas.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
-### O Plano da IA
+---
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+## 📚 Aprendizados
 
-### O Resultado
+Os princípios das Aulas que orientam este kit:
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+- **Bom pedido:** quanto menos a IA precisa adivinhar, melhor consigo avaliar a resposta.
+- **Delegação:** objetivo, contexto, recursos, limites e sucesso.
+- **Supervisão:** definir → delegar → acompanhar → validar.
+- **Segurança:** pare → confira → use. Provável não é o mesmo que verdadeiro.
 
-### Como Foi para Você
+## 📂 Estrutura do Repositório
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+```text
+📁 meu-kit-de-ia/
+│
+├── README.md
+├── 📁 01-prompts/
+├── 📁 02-templates/
+├── 📁 03-checklists/
+├── 📁 04-skills/
+└── 📁 05-delegacao-e-automacao/
+```
+
+---
+
+**Desafio de Projeto | DIO**
+
+*Projeto desenvolvido para fins educacionais.*
